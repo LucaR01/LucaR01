@@ -35,7 +35,7 @@ I'm Luca and I'm an italian developer.
   <img align="center" alt="LaTeX" height="45" src="https://github.com/devicons/devicon/blob/master/icons/latex/latex-original.svg" />
   <img align="center" alt="APL" height="40" src="https://github.com/devicons/devicon/blob/master/icons/apl/apl-original.svg" />
   <img align="center" alt="Assembly" height="40" src="icons/asm/x86_icon.png" />
-  <img align="center" alt="Rust" height="40" src="https://github.com/devicons/devicon/blob/master/icons/rust/rust-original.svg" />
+  <img align="center" alt="Rust" height="40" src="icons/Rust/Original_Ferris.svg.webp" />
   <img align="center" alt="Svelte" height="40" src="https://github.com/devicons/devicon/blob/master/icons/svelte/svelte-original.svg" />
 </p>
 
@@ -54,10 +54,12 @@ I'm Luca and I'm an italian developer.
   <img align="center" alt="Flutter" height="40" src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" />
   <img align="center" alt="Android Studio" height="40" src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg" />
   <img align="center" alt="CLion" height="40" src="https://github.com/devicons/devicon/blob/master/icons/clion/clion-original.svg" />
+  <img align="center" alt="CLion" height="40" src="icons/RustRover/rustrover_logo.png" />
   <img align="center" alt="JetBrains" height="40" src="https://github.com/devicons/devicon/blob/master/icons/jetbrains/jetbrains-original.svg" />
   <img align="center" alt="Docker" height="40" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" />
   <img align="center" alt="Canva" height="40" src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" />
   <img align="center" alt="Tauri" height="40" src="https://github.com/devicons/devicon/blob/master/icons/tauri/tauri-original.svg" />
+  <img align="center" alt="Affinity" height="40" src="icons/Affinity/affinity.svg" />
 </p>
 
 ## Operating Systems
