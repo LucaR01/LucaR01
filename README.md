@@ -32,8 +32,8 @@ I'm Luca and I'm an italian developer.
     <td><img alt="jQuery" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg" /></td>
     <td><img alt="Markdown" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/markdown/markdown-original.svg" /></td>
     <td><img alt="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" /></td>
-    <td><img alt="TeX" height="40" width="40" src="icons/TeX/LaTeX_project.png" /></td>
-    <td><img alt="APL" height="30" width="40" src="icons/APL/apl_icon.png" /></td>
+    <td><img alt="LaTeX" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/latex/latex-original.svg" /></td>
+    <td><img alt="APL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apl/apl-original.svg" /></td>
     <td><img alt="Assembly" height="30" width="40" src="icons/asm/x86_icon.png" /></td>
     <td><img alt="Rust" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" /></td>
     <td><img alt="Svelte" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/svelte/svelte-original.svg" /></td>
@@ -51,7 +51,7 @@ I'm Luca and I'm an italian developer.
   <img align="center" alt="Trello" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/trello/trello-plain.svg" />
   <img align="center" alt="Figma" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" />
   <img align="center" alt="Atom" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/atom/atom-original.svg" />
-  <img align="center" alt="Maven" height="30" width="40" src="./icons/Maven/maven.png" />
+  <img align="center" alt="Maven" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/maven/maven-original.svg" />
   <img align="center" alt="CodeBlocks" height="50" width="50" src="./icons/CodeBlocks/CodeBlocks_icon.png" />
   <img align="center" alt="Flutter" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" />
   <img align="center" alt="Android Studio" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg" />
@@ -59,6 +59,7 @@ I'm Luca and I'm an italian developer.
   <img align="center" alt="JetBrains" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/jetbrains/jetbrains-original.svg" />
   <img align="center" alt="Docker" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" />
   <img align="center" alt="Canva" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" />
+  <img align="center" alt="Tauri" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/tauri/tauri-original.svg" />
 </div>
   
 ## Operating Systems
