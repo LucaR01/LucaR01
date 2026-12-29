@@ -35,6 +35,8 @@ I'm Luca and I'm an italian developer.
     <td><img alt="TeX" height="40" width="40" src="icons/TeX/LaTeX_project.png" /></td>
     <td><img alt="APL" height="30" width="40" src="icons/APL/apl_icon.png" /></td>
     <td><img alt="Assembly" height="30" width="40" src="icons/asm/x86_icon.png" /></td>
+    <td><img alt="Rust" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" /></td>
+    <td><img alt="Svelte" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/svelte/svelte-original.svg" /></td>
   </tr>
 </table>
   
@@ -53,6 +55,10 @@ I'm Luca and I'm an italian developer.
   <img align="center" alt="CodeBlocks" height="50" width="50" src="./icons/CodeBlocks/CodeBlocks_icon.png" />
   <img align="center" alt="Flutter" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" />
   <img align="center" alt="Android Studio" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg" />
+  <img align="center" alt="CLion" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/clion/clion-original.svg" />
+  <img align="center" alt="JetBrains" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/jetbrains/jetbrains-original.svg" />
+  <img align="center" alt="Docker" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" />
+  <img align="center" alt="Canva" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" />
 </div>
   
 ## Operating Systems
@@ -62,6 +68,7 @@ I'm Luca and I'm an italian developer.
   <img align="center" alt="Debian" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/debian/debian-original.svg" />
   <img align="center" alt="Windows" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/windows8/windows8-original.svg" />
   <img align="center" alt="Ubuntu" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-plain.svg" />
+  <img align="center" alt="CachyOS" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/cachyos/cachyos-original.svg" />
 </div>
 
 ### Some of the projects I worked on:
