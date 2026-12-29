@@ -60,6 +60,7 @@ I'm Luca and I'm an italian developer.
   <img align="center" alt="Canva" height="40" src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" />
   <img align="center" alt="Tauri" height="40" src="https://github.com/devicons/devicon/blob/master/icons/tauri/tauri-original.svg" />
   <img align="center" alt="Affinity" height="40" src="icons/Affinity/affinity.svg" />
+  <img align="center" alt="Blender" height="40" src="https://github.com/devicons/devicon/blob/master/icons/blender/blender-original.svg" />
 </p>
 
 ## Operating Systems
